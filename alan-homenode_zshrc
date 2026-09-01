@@ -1,0 +1,21 @@
+# Machine-specific override: homenode (alan-homenode)
+# Sourced by ~/.zshrc — per AGENTS.md, host-specific settings live here.
+
+# opencode
+export PATH=/home/alan/.opencode/bin:$PATH
+
+# Cargo / Rust
+export PATH="$HOME/.cargo/bin:$PATH"
+
+# Hermes Agent — ensure ~/.local/bin is on PATH
+export PATH="$HOME/.local/bin:$PATH"
+
+function prompt_char {
+    echo '🏠'
+}
+alias chromium="flatpak run org.chromium.Chromium"
+
+# h3r — MiniMax H3 video generation on Runpod (endpoint mkhwracvf0d4i4, EUR-IS-1)
+export RUNPOD_API_KEY=$(grep "^RUNPOD_API_KEY=" ~/.hermes/.env | cut -d= -f2-)
+export H3R_ENDPOINT_ID=mkhwracvf0d4i4
+export H3R_GPU_HOURLY=3.49
