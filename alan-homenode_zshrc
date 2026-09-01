@@ -15,7 +15,8 @@ function prompt_char {
 }
 alias chromium="flatpak run org.chromium.Chromium"
 
-# h3r — MiniMax H3 video generation on Runpod (endpoint mkhwracvf0d4i4, EUR-IS-1)
+# h3r — MiniMax H3 video generation on Runpod (endpoints: FL2VA t2v mkhwracvf0d4i4, Ref2VA --ref rouorfwhwh5u3f)
 export RUNPOD_API_KEY=$(grep "^RUNPOD_API_KEY=" ~/.hermes/.env | cut -d= -f2-)
 export H3R_ENDPOINT_ID=mkhwracvf0d4i4
+export H3R_ENDPOINT_REF=rouorfwhwh5u3f
 export H3R_GPU_HOURLY=3.49
