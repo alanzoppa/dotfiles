@@ -56,11 +56,11 @@ setup:
 	@echo "Setting up opencode..."
 	@if command -v opencode >/dev/null 2>&1 || [ -x "$(HOME)/.opencode/bin/opencode" ]; then \
 		echo "  opencode already installed"; \
-	elif command -v npx >/dev/null 2>&1; then \
+	elif command -v npm >/dev/null 2>&1; then \
 		echo "  Installing opencode..."; \
-		npx -y opencode@latest install; \
+		npm install -g opencode-ai; \
 	else \
-		echo "  Warning: npx not found, cannot install opencode"; \
+		echo "  Warning: npm not found, cannot install opencode"; \
 	fi
 	@$(MAKE) --no-print-directory opencode
 	@$(MAKE) --no-print-directory impeccable-skill
