@@ -73,3 +73,6 @@ fi
 
 # opencode
 export PATH=/home/alan/.opencode/bin:$PATH
+
+# Added by OpenAgents installer
+export PATH="/home/alan/.openagents/nodejs/bin:/home/alan/.openagents/nodejs/node_modules/.bin:$PATH"
